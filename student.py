@@ -1,9 +1,10 @@
-def student_details(name, usn, college, city):
+
+def student_details(name, usn, college, city, email):
     result = {
         "name": name,
         "usn": usn,
         "college": college,
-        "city": city
+        "city": city,
+        "email": email
     }
-
     return result
